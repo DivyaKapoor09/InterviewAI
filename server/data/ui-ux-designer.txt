@@ -1,0 +1,31 @@
+# UI/UX Designer|🎨|User research, wireframes and design principles
+e|What is the difference between UI and UX?|UI is the visual interface; UX is the overall experience and usability.|visual/interface,experience,usability,button/colour/color/layout,user
+e|What is a wireframe?|A low detail layout sketch showing structure and content placement.|low fidelity/sketch,layout,structure,content,before
+e|What is a prototype?|A clickable model used to test ideas before development.|clickable/interactiv,model,test,before development,feedback
+e|What is user research?|Studying users' needs and behaviour through interviews, surveys and observation.|need,behaviour/behavior,interview,survey,observ
+e|What is a persona?|A fictional profile representing a user group with goals and pain points.|fictional/profile,represent,goal,pain,research
+e|What are the basic design principles?|Contrast, alignment, repetition, proximity, hierarchy and consistency.|contrast,align,proximity,hierarchy,consisten
+e|Why is colour contrast important?|It keeps text readable and accessible, following WCAG ratios.|readab,accessib,wcag,ratio/4.5,visual impair/low vision
+e|Which design tools have you used?|Figma, Adobe XD, Sketch and Photoshop, for design, prototyping and collaboration.|figma,adobe/xd,prototyp,collaborat,component
+e|What is typography and why does it matter?|Choosing and arranging type for readability, hierarchy and brand.|font/type,readab,hierarchy,size/spacing,brand/consisten
+e|What is white space?|Empty space that groups content, improves focus and readability.|empty/space,focus,readab,group/separat,clutter
+m|Describe your design process.|Empathise, define, ideate, prototype and test, iterating on feedback.|empath/research,define,ideat,prototyp,test
+m|What is usability testing?|Watching real users perform tasks to find problems.|real user,task,observ,problem,feedback/iterat
+m|What is a user journey map?|A map of steps, emotions and pain points as a user reaches a goal.|step/stage,emotion,pain,touchpoint,goal
+m|What is information architecture?|Organising and labelling content so people can find it.|organi,label,navigat,find,structure/card sort
+m|What are Nielsen's heuristics?|Principles such as visibility of status, consistency, error prevention and user control.|visibility,consisten,error prevention,control,recognition/match
+m|What is a design system?|Reusable components, tokens and guidelines that keep products consistent.|component,reus,guideline,consisten,token/library
+m|Low fidelity vs high fidelity?|Low fidelity is quick and rough for early ideas; high fidelity is detailed, realistic and used to test behaviour close to the product.|rough/quick,detail,realistic,early,test/feedback
+m|What is mobile first design?|Design for small screens first, then enhance for larger ones.|small screen,first,progressive/enhance,priorit,responsive
+m|How do you design for accessibility?|Contrast, keyboard support, alt text, readable sizes and not relying on colour alone.|contrast,keyboard,alt,size,colour alone/color alone/screen reader
+m|How do you handle negative design feedback?|Listen, ask for the reason, tie to user goals and iterate or test.|listen,understand/why,user/goal,data/test,iterat
+m|What is Fitts's law?|Time to reach a target depends on its distance and size, so make key targets large and near.|distance,size,target,button,time
+h|How do you measure UX success?|Task success rate, time on task, errors, SUS score, retention and conversion.|success rate,time on task,error,sus/satisfaction,conversion/retention
+h|What is Hick's law?|More choices increase decision time, so simplify and group options.|choice,decision,time,simplif,group
+h|How would you redesign a confusing checkout?|Study analytics, test with users, remove steps and fields, show progress and test again.|analytics/data,user test,simplif/fewer,progress,iterat/a/b
+h|How do you balance user needs and business goals?|Find shared outcomes, prioritise with data and make trade offs clear.|user,business,priorit,data,trade
+h|What is A/B testing in design?|Showing two variants to random users and comparing a metric.|two variant/version,random,metric,compar,significan
+h|What are dark patterns?|Designs that trick users into unwanted actions; avoid them to keep trust.|trick/manipulat,unwanted,trust,ethic,example/hidden
+h|How do you hand off designs to developers?|Share specs, components, states, assets and discuss constraints.|spec,component,state,asset,communicat/collaborat
+h|What is cognitive load and how do you reduce it?|The mental effort needed; reduce with chunking, familiar patterns and clear hierarchy.|mental effort/memory,chunk,familiar,hierarchy,simplif/remove
+h|Walk me through a design project in your portfolio.|Explain the problem, your role, research, iterations and outcome.|problem,my role/i,research,iterat/prototype,result/outcome

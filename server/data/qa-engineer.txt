@@ -1,0 +1,31 @@
+# QA Engineer|🧪|Testing concepts, test cases and automation
+e|What is software testing?|Checking software to find defects and confirm it meets requirements and quality.|defect/bug,requirement,quality,verify/check,user/expected
+e|What is the difference between verification and validation?|Verification checks we build the product right through reviews; validation checks we build the right product by running it.|building the product right/verif,right product/valid,review/static,execut/dynamic,requirement/user
+e|What is a test case?|A set of preconditions, steps, test data and expected result to check one behaviour.|precondition,step,data/input,expected,actual/id
+e|What is the difference between severity and priority?|Severity is the impact on the system; priority is how urgently it must be fixed.|impact,urgen,fix,business,example/high/low
+e|What is a bug life cycle?|New, assigned, open, fixed, retest, verified and closed, or reopened or rejected.|new,assign,fix,retest/verif,close/reopen
+e|What is smoke testing?|A quick check of critical functions on a new build to decide whether deeper testing can proceed.|quick/basic,critical/core,build,stable,before/further
+e|What is the difference between functional and non functional testing?|Functional checks what the system does; non functional checks performance, security and usability.|what/feature,requirement,performance,security,usability
+e|What is black box and white box testing?|Black box tests behaviour without seeing code; white box tests internal logic and paths.|without/no knowledge,behaviour/behavior/input,internal,code,path/structure
+e|What is regression testing?|Retesting existing features after changes to make sure nothing broke.|existing,change,broke/affect,retest/again,automat
+e|What are the levels of testing?|Unit, integration, system and acceptance testing.|unit,integration,system,acceptance,uat/user
+m|What is the difference between retesting and regression testing?|Retesting confirms a specific fixed defect; regression checks other areas were not affected.|fixed/specific,defect,other/existing,affect/side,automat
+m|Write test scenarios for a login page.|Valid and invalid credentials, empty fields, password masking, lockout, forgot password, SQL injection and session handling.|valid,invalid,empty/blank,mask/password,security/injection/lock
+m|What is boundary value analysis?|Testing values at, just below and just above the limits of an input range.|boundar/edge/limit,minimum,maximum,just below/just above,range
+m|What is equivalence partitioning?|Dividing inputs into classes expected to behave the same and testing one from each.|class/partition/group,same,valid,invalid,represent/one value
+m|What is a test plan?|A document covering scope, strategy, resources, schedule, risks and entry and exit criteria.|scope,strategy/approach,resource,schedule,risk/exit criteria
+m|What should a good bug report contain?|Clear title, steps to reproduce, expected and actual result, environment, severity and screenshots.|title/summary,steps,expected,environment,screenshot/log/severity
+m|When would you automate a test and when not?|Automate stable, repetitive, high value tests; keep exploratory, usability and one off tests manual.|repetit,stable,regression,manual,explorat/usability/cost
+m|What is Selenium?|An open source tool to automate web browsers with WebDriver in several languages.|open source,web,browser,webdriver,language
+m|What is API testing?|Testing endpoints directly for status codes, response data, errors and performance using tools such as Postman.|endpoint/request,status,response,postman/tool,error/valid
+m|What is exploratory testing?|Simultaneous learning, designing and executing tests without fixed scripts.|without script/unscripted,learn,design,execut,experience/creativ
+m|What is the testing pyramid?|Many unit tests, fewer integration tests and fewest end to end UI tests.|unit,integration,end to end/ui,many/base,fast/cost
+h|How do you test when requirements are unclear?|Ask stakeholders, use similar systems, document assumptions and do exploratory testing.|ask/clarif,stakeholder/developer/analyst,assum,explorat,document
+h|What is the difference between load, stress and spike testing?|Load checks expected traffic, stress pushes beyond limits, spike applies sudden surges.|load,expected,stress/beyond/break,spike/sudden,performance/tool
+h|What are implicit and explicit waits in Selenium?|Implicit sets a global wait for finding elements; explicit waits for a specific condition on an element.|implicit,global,explicit,condition,element
+h|Explain the Page Object Model.|A design pattern where each page is a class holding locators and actions, improving reuse and maintenance.|page,class,locator,reus,maint
+h|What is a flaky test and how do you fix it?|A test that passes or fails without code change; fix timing, shared data, dependencies and unstable locators.|intermittent/random/sometimes,wait/timing,data,isolat/independen,locator/environment
+h|How do you decide what to test with limited time?|Risk based testing: prioritise critical, frequently used and recently changed areas.|risk,priorit,critical,change,user/business
+h|What is CI/CD and where does testing fit?|Automated build and delivery pipelines where tests run on each commit and gate releases.|continuous,pipeline,commit/build,automat,gate/deploy
+h|A bug is found in production. What do you do?|Reproduce and log it, assess impact, get a hotfix, verify it, then find the root cause and add a test.|reproduc,impact,fix/hotfix,root cause,test case/prevent
+h|What is defect leakage and how do you measure testing quality?|Defects missed by testing and found later; measure leakage percentage, coverage and defect density.|missed/escape,production/later,percent/ratio,coverage,density/metric

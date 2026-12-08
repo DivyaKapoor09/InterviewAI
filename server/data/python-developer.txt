@@ -1,0 +1,31 @@
+# Python Developer|🐍|Core Python, OOP, libraries and web frameworks
+e|What are the key features of Python?|Interpreted, dynamically typed, readable, object oriented with a large standard library and cross platform.|interpret,dynamic,readab/simple,object,librar
+e|What is the difference between a list and a tuple?|Lists are mutable; tuples are immutable, slightly faster and can be dictionary keys.|mutable,immutable,faster/memory,key/hash,bracket/parenthes
+e|What is a dictionary?|A mutable collection of key value pairs with fast hash based lookup and unique keys.|key,value,unique,hash/fast,mutable
+e|What is PEP 8?|The Python style guide covering naming, indentation and layout for readable code.|style,guide,indent,naming,readab
+e|What is the difference between == and is?|== compares values; is checks whether two names refer to the same object in memory.|value,identity/same object,memory,reference,none
+e|What are *args and **kwargs?|*args collects extra positional arguments as a tuple; **kwargs collects keyword arguments as a dictionary.|positional,keyword,tuple,dict,variable/any number
+e|How does indentation matter in Python?|It defines code blocks; wrong indentation raises an error.|block,syntax,error,space,scope/structure
+e|What are Python modules and packages?|A module is a .py file; a package is a folder of modules, imported for reuse.|file,folder/director,import,reus,__init__
+e|How is exception handling done?|Using try, except, else and finally, and raise for custom errors.|try,except,finally,raise,error
+e|What is a set and when is it useful?|An unordered collection of unique items, useful for removing duplicates and fast membership tests.|unordered,unique,duplicat,membership,union/intersect
+m|What is a list comprehension?|A concise way to build a list from an iterable with an optional condition.|concise/short,list,iterable/loop,condition,expression
+m|What are decorators?|Functions that wrap another function to add behaviour without changing it, using the @ syntax.|function,wrap,behaviour/behavior/functionality,without chang/without modif,@/logging
+m|What are generators and yield?|Generators produce values lazily one at a time with yield, saving memory.|yield,lazy,one at a time,memory,iterat
+m|What is the difference between shallow and deep copy?|A shallow copy shares nested objects; a deep copy recursively duplicates them.|shallow,deep,nested,reference/share,copy module/independent
+m|Explain lambda functions.|Small anonymous single expression functions, often used with map, filter and sorted.|anonymous,single expression,map/filter,sort,short
+m|What is self in a class?|It refers to the current instance and gives access to its attributes and methods.|instance,current,attribute,method,first parameter
+m|What is __init__?|The initialiser called when an object is created, to set its attributes.|constructor/initiali,object,creat,attribute,automatic
+m|What are virtual environments?|Isolated environments with their own packages to avoid version conflicts between projects.|isolat,package/depend,version,conflict,project/pip/venv
+m|What is a context manager?|An object used with with that handles setup and cleanup through __enter__ and __exit__.|with,cleanup/close,__enter__,__exit__,file/resource
+m|Compare NumPy and Pandas.|NumPy provides fast numeric arrays; Pandas provides labelled Series and DataFrames for tabular data.|array,numeric,dataframe,series,tabular/label
+m|What is the difference between Django and Flask?|Django is a full featured framework with ORM and admin; Flask is a lightweight microframework you extend.|full/batteries,orm,admin,lightweight/micro,flexib
+h|What is the Global Interpreter Lock?|A CPython lock letting one thread run bytecode at a time; use multiprocessing for CPU work, threads or asyncio for IO.|one thread,cpython/interpreter,cpu,multiprocess,io/asyncio
+h|How does memory management work in Python?|Reference counting plus a cyclic garbage collector, with private heap allocation.|reference count,garbage,cycl,heap,automatic
+h|What is the difference between multithreading and multiprocessing?|Threads share memory and suit IO; processes have separate memory and use many cores for CPU work.|share,separate,io,cpu,gil
+h|Explain asyncio and async await.|Cooperative concurrency on an event loop where coroutines pause at await during IO.|event loop,coroutine,await,concurren,io
+h|What are class methods and static methods?|A classmethod receives cls and can build instances; a staticmethod receives neither self nor cls.|classmethod,cls,staticmethod,self,decorator/factory
+h|What is method resolution order?|The order Python searches classes in multiple inheritance, computed by C3 linearisation and shown by __mro__.|order,multiple inherit,c3/linear,mro,super
+h|What are metaclasses?|Classes that create classes; type is the default metaclass, used to customise class creation.|class of a class/creates class,type,creat,customi/control,framework/orm
+h|How would you build a REST API in Python?|Use Flask, FastAPI or Django REST, define routes for HTTP methods, validate input, use a database and handle errors and auth.|flask/fastapi/django,route/endpoint,get/post/method,valid,database/auth
+h|How do you optimise slow Python code?|Profile first, improve algorithms and data structures, use built ins, caching and vectorisation.|profil,algorithm,data structure,cach/lru,vector/numpy/built in

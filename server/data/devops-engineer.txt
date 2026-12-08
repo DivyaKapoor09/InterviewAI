@@ -1,0 +1,31 @@
+# DevOps Engineer|⚙️|Linux, CI/CD, containers and cloud
+e|What is DevOps?|A culture joining development and operations with automation to deliver software faster and reliably.|development,operation,collaborat/culture,automat,faster/reliab
+e|What is continuous integration?|Developers merge often and each change is built and tested automatically.|merge,frequent,build,test,automat
+e|What is the difference between continuous delivery and deployment?|Delivery keeps code releasable with manual approval; deployment releases to production automatically.|delivery,deployment,manual/approval,automatic,production
+e|What is a container?|A lightweight isolated package of an app and its dependencies sharing the host kernel.|lightweight,isolat,depend,kernel/host,portable
+e|What is Docker?|A platform to build, ship and run containers using images and Dockerfiles.|container,image,dockerfile,build,run
+e|Name common Linux commands you use.|ls, cd, grep, chmod, ps, top, tail and systemctl for files, processes and services.|ls/cd,grep,chmod/permission,ps/top,tail/log/systemctl
+e|What is Git branching?|Creating separate lines of work, then merging through pull requests.|branch,separate/isolat,merge,pull request,main
+e|What is cloud computing?|On demand computing resources over the internet with pay as you go, as IaaS, PaaS and SaaS.|internet,on demand,pay,iaas/paas,saas/scal
+e|What is a server and a port?|A server provides services; a port number identifies a service on a machine, such as 80 or 443.|service,number,80/443,identif,request
+e|What is monitoring?|Collecting metrics and logs and alerting on problems.|metric,log,alert,health/performance,tool/prometheus/grafana
+m|What is the difference between a Docker image and a container?|An image is a read only template; a container is a running instance with a writable layer.|template,read only,instance,running,layer
+m|Containers vs virtual machines?|VMs include a guest OS on a hypervisor; containers share the host kernel and start faster.|guest os,hypervisor,kernel,lightweight,faster
+m|What is Kubernetes?|An orchestrator that deploys, scales and heals containers using pods and services.|orchestrat,pod,scal,self heal,service/deploy
+m|What is Infrastructure as Code?|Managing infrastructure with versioned files using tools such as Terraform.|code/file,version,terraform/cloudformation,repeat/consisten,automat
+m|What is a load balancer?|It spreads traffic across servers to improve availability and performance, with health checks.|distribut,traffic,server,availab,health check
+m|What is Jenkins or GitHub Actions used for?|Running pipelines that build, test and deploy on triggers.|pipeline,build,test,deploy,trigger/commit
+m|How do you manage secrets?|Never commit them; use secret managers or environment variables with least privilege and rotation.|not commit/never,vault/secret manager,environment variable,rotat,least privilege/encrypt
+m|What is a reverse proxy?|A server in front of backends that forwards requests, handles TLS and caching, such as Nginx.|forward,backend,nginx,tls/ssl,cach/load
+m|What is horizontal versus vertical scaling?|Horizontal adds more machines, improving availability; vertical adds more CPU or RAM to a single machine and hits a limit.|more machine/instance,cpu/ram,single,limit,availab
+m|How do you check why a Linux service is down?|Check status and logs, ports, disk, memory and recent changes.|status/systemctl,log/journalctl,port,disk/memory,change
+m|What is DNS?|It translates domain names into IP addresses using records like A and CNAME.|domain,ip,translat/resolv,record,cname
+h|Explain blue green and canary deployments.|Blue green switches traffic between two environments; canary releases to a small share first, with rollback.|two environment,switch,canary,small/percent,rollback
+h|What is a Kubernetes Deployment, Service and Ingress?|Deployment manages replica pods, Service gives a stable address, Ingress routes external HTTP.|replica,pod,stable/ip,external,rout
+h|What is observability?|Understanding system state from metrics, logs and traces.|metric,log,trace,internal state,debug
+h|How would you reduce Docker image size?|Use small base images, multi stage builds, fewer layers and dockerignore.|alpine/slim/base,multi stage,layer,dockerignore,cache/remove
+h|What are SLI, SLO and SLA?|An indicator measures service, an objective is the target and an agreement is the contract with consequences.|indicator,objective/target,agreement,contract/penalty,uptime/latency
+h|How do you handle a production outage?|Acknowledge, assess impact, communicate, mitigate or roll back, then do a blameless postmortem.|impact,communicat,rollback/mitigat,root cause,postmortem
+h|What is Terraform state?|A file mapping configuration to real resources, kept remotely with locking.|state file,map/track,resource,remote,lock
+h|What is GitOps?|Using Git as the source of truth, with agents reconciling the cluster to it.|git,source of truth,declarative,reconcil/sync,argo/flux
+h|How do you secure a CI/CD pipeline?|Least privilege, secret protection, dependency and image scanning, signed artifacts and reviews.|least privilege,secret,scan,sign,review/approval

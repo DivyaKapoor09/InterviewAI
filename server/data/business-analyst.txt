@@ -1,0 +1,31 @@
+# Business Analyst|📈|Requirements, stakeholders and process improvement
+e|What does a business analyst do?|Understands business needs, gathers requirements and bridges stakeholders and the technical team.|requirement,stakeholder,business need,bridge/communicat,solution
+e|What is a stakeholder?|Anyone affected by or influencing the project, such as users, managers and developers.|affect,influenc/interest,user/customer,manager/sponsor,team
+e|What is a requirement?|A condition or capability the solution must satisfy.|need/condition,solution/system,functional,must,business/user
+e|Functional vs non functional requirements?|Functional describe what the system does; non functional describe qualities like speed and security.|what,feature/function,performance,security,quality/usability
+e|What is a user story?|A short need written as: as a user, I want something, so that I get a benefit.|as a,i want,so that/benefit,short,acceptance
+e|What is SWOT analysis?|Strengths, weaknesses, opportunities and threats.|strength,weakness,opportunit,threat,internal/external
+e|What is a BRD?|A business requirements document stating objectives, scope and needs.|business requirement document,objective,scope,stakeholder,need
+e|What is a use case?|A description of how an actor interacts with a system to reach a goal, with flows.|actor,interact,goal,flow/step,system
+e|What is a flowchart?|A diagram of steps and decisions in a process.|diagram,step,decision,process,symbol/arrow
+e|Which tools does a business analyst use?|Excel, SQL, Jira, Visio and BI tools.|excel,sql,jira,visio/figma/diagram,power bi/tableau
+m|How do you gather requirements?|Interviews, workshops, surveys, observation, document analysis and prototypes.|interview,workshop,survey/questionnaire,observ,document/prototype
+m|How do you handle conflicting requirements?|Understand each need, check business value, facilitate agreement and escalate if required.|understand,priorit/value,discuss/workshop,agree/compromise,escalat/sponsor
+m|What is MoSCoW prioritisation?|Must have, should have, could have and won't have.|must,should,could,won't/wont/will not,priorit
+m|What is gap analysis?|Comparing the current state with the desired state and planning how to close the gap.|current/as is,future/desired/to be,difference,action/plan,improv
+m|What is scope creep?|Uncontrolled growth of scope; manage it with a baseline and change control.|uncontrolled/additional,scope,change control,baseline/document,impact
+m|What is the difference between BA work in Agile and Waterfall?|Waterfall documents upfront; Agile refines a backlog continuously with user stories.|upfront/sequential,iterat/sprint,backlog,user stor,feedback
+m|What is a product backlog?|A prioritised list of features and fixes the team may build.|priorit,list,feature,product owner,refine/groom
+m|What is process modelling?|Mapping workflows, for example with BPMN, to find waste and improve.|workflow/process,map/diagram,bpmn/swimlane,bottleneck/waste,improv
+m|What are acceptance criteria?|Testable conditions a story must meet to be accepted.|condition,testab,story,accept,given/done
+m|What is UAT and your role in it?|Users validate the solution against needs; the BA plans scenarios, supports and tracks issues.|user,valid,scenario,support,defect/issue/sign off
+m|What KPIs would you track for an e-commerce site?|Conversion rate, average order value, cart abandonment, retention and acquisition cost.|conversion,order value,abandon,retention,acquisition/revenue
+h|How would you do a root cause analysis?|Define the problem, collect data and use 5 whys or fishbone, then verify and fix.|problem,data,five why/5 why,fishbone/ishikawa,verify/solution
+h|What is a cost benefit analysis?|Comparing all costs with expected benefits, including ROI and payback, to decide.|cost,benefit,roi/return,payback/time,decision
+h|A stakeholder keeps changing requirements. What do you do?|Understand why, show impact, use change control and agree priorities.|understand/why,impact,change control,document,priorit/agree
+h|What is a traceability matrix?|A table linking requirements to design and tests so nothing is missed.|link/map,requirement,test,coverage/missed,change
+h|How do you validate that a requirement is good?|Check it is clear, complete, consistent, testable and feasible with stakeholders.|clear,complete,consisten,testab,feasib
+h|How would you analyse why customers are leaving?|Measure churn, segment, study feedback and behaviour, form hypotheses and recommend actions.|churn,segment,feedback/survey,data,recommend/action
+h|What is BPR?|Business process reengineering: radically redesigning processes for big gains.|redesign/reengineer,process,radical/fundamental,cost/efficien,performance
+h|How do you present a business case?|State the problem, options, costs, benefits, risks and a recommendation.|problem,option,cost,risk,recommend
+h|How do you work with developers who disagree with a requirement?|Listen to constraints, explain the business goal, explore alternatives and agree together.|listen,constraint,business goal/why,alternative,agree

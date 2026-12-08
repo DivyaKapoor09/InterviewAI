@@ -1,0 +1,31 @@
+# HR Round|🤝|Behavioural and personality questions every fresher gets
+e|Tell me about yourself.|Give your education, key skills, projects or internship, and your career goal in under two minutes, linked to the role.|education/degree/student/university/mca/bca,skill,project/intern,goal/looking/aspire,role/company
+e|Why do you want to join our company?|Mention specific facts about the company, how its work matches your skills, and how you want to contribute and grow.|company/your,product/work/culture/value,skill,contribut,grow/learn
+e|What are your strengths?|Name two or three relevant strengths and support each with a real example.|strength/i am/good at,example/for instance/when,team/communicat/problem/learn,project/work,result/help
+e|What is your biggest weakness?|Share a real but manageable weakness, the steps you take to improve it and the progress made.|weakness/sometimes/i tend,improv/working on,step/practice/started,progress/now/better,learn
+e|Where do you see yourself in five years?|Show ambition tied to the role: grow skills, take more responsibility, lead and add value to the company.|grow/learn,skill/expert,responsib/lead/senior,company/organisation/organization,contribut/value
+e|Why should we hire you?|Match your skills and achievements to the job needs and show eagerness to learn and deliver.|skill,project/experience/intern,learn,contribut/deliver/value,role/requirement
+e|What do you know about this role?|Describe main responsibilities, required skills and how the role supports the business.|responsib,skill,team,business/company/customer,learn/research
+e|What are your hobbies?|Mention genuine interests and what they teach you, such as discipline or creativity.|hobby/i like/i enjoy,reading/sport/music/travel/draw/cod,help/teach,creativ/disciplin/relax,time
+e|Are you willing to relocate?|Answer honestly, show flexibility and mention any practical constraint clearly.|yes/willing/open,relocat/move,opportunity,learn/grow/career,flexib/adapt
+e|How do you describe your communication style?|Clear and respectful, listening first, adapting to the audience and confirming understanding.|clear,listen,adapt/audience,respect,feedback/understand
+m|Describe a time you worked in a team.|Use STAR: situation, your task, the actions you took and the result.|team,situation/project/when,my role/i was/i did,action/i handled/i helped,result/complet/success
+m|Tell me about a conflict you faced and how you resolved it.|Explain the disagreement calmly, how you listened to both sides, found common ground and the outcome.|conflict/disagree,listen,discuss/communicat,solution/compromise/common,result/resolv
+m|Describe a failure and what you learned.|Own a real failure, explain what you changed and show a later improvement.|fail/mistake,i/my,learn,chang/improv,next time/after/later
+m|How do you handle pressure and deadlines?|Break work into tasks, prioritise, plan time, communicate early and stay calm.|priorit,plan/schedul,break/task,calm/focus,communicat/example
+m|Tell me about a time you showed leadership.|Describe the situation, how you guided people, decisions made and the result.|lead,team/people,decision/plan/organis/organiz,motivat/delegat/guid,result/success
+m|How do you respond to criticism?|Listen without getting defensive, ask for specifics, act on it and follow up.|listen,calm/not defensive/open,ask/specific,improv/act,thank/learn
+m|How do you prioritise multiple tasks?|Rank by urgency and importance, set deadlines, use lists or tools and communicate trade offs.|urgen,importan,deadline,list/tool/plan,communicat
+m|Describe a time you learned something quickly.|Explain what you needed to learn, your method, how long it took and how you applied it.|learn,new,practice/course/document/tutorial,week/day/time,appl/project/result
+m|What motivates you?|Name real motivators such as solving problems, learning and impact, with an example.|motivat,learn,problem/challenge,impact/result/help,example/when
+m|Do you prefer working alone or in a team?|Show you can do both: focus alone and collaborate in teams, with examples.|both,team,alone/independent,collaborat,example/depend
+m|What are your salary expectations?|Say you are open and want a fair market rate, mention research and focus on learning and the whole package.|open/flexib/negotia,market/industry/standard,research,learn/grow,company/role
+h|Tell me about a time you disagreed with your manager or mentor.|Explain how you raised it respectfully with data, accepted the final decision and what came of it.|disagree,respect/polite,data/reason/explain,listen/understand,decision/result
+h|Describe a situation where you took initiative.|Show a problem you noticed unprompted, what you did and the impact.|notic/saw/identif,initiative/i decided/i started/volunteer,action/created/organised/organized,impact/result,team/people
+h|How would you handle a teammate who is not contributing?|Talk privately, understand the reason, offer help, agree on clear tasks and escalate only if needed.|talk/private,understand/reason,help/support,task/clear,escalat/manager/lead
+h|What would you do if you missed an important deadline?|Inform stakeholders early, own it, give a revised plan and prevent recurrence.|inform/communicat,responsib/own,reason,new plan/revised/timeline,prevent/learn
+h|Tell me about your most significant achievement.|Describe the challenge, your actions and a measurable result, and why it matters to you.|achiev/proud,challenge,i/my,action/worked,result/number/won/percent
+h|How do you deal with an ambiguous task?|Ask clarifying questions, state assumptions, start small, get feedback and adjust.|clarif/ask,assum,small/prototype/first,feedback,adjust/iterat
+h|If you had two job offers, how would you choose?|Compare learning, role fit, culture, growth and stability honestly.|learn,grow,role/fit,culture/team,compar/value
+h|What would your friends or teammates say about you?|Give two or three qualities with an example that shows them.|say,helpful/reliable/hardworking/creative/honest/supportive,example/when,team,because
+h|Do you have any questions for us?|Ask thoughtful questions about the team, training, success measures and next steps.|yes/question/would like to ask,team,training/learn/grow,success/expect/performance,next step/project

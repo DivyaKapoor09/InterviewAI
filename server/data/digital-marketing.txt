@@ -1,0 +1,31 @@
+# Digital Marketing|📣|SEO, ads, social media and analytics
+e|What is digital marketing?|Promoting products through online channels like search, social, email and content.|online,search,social,email,content
+e|What is SEO?|Improving a site so it ranks higher in organic, unpaid search engine results for relevant keywords, bringing more traffic.|rank,search engine,organic,keyword,traffic
+e|SEO vs SEM?|SEO earns organic traffic; SEM includes paid search ads.|organic,paid,ads/ppc,long term,immediate/quick
+e|What is content marketing?|Creating useful content to attract and keep an audience.|valuable/useful,content,audience,attract,blog/video
+e|What is a target audience?|The specific group most likely to buy, defined by demographics, interests and behaviour.|group,demograph,interest,behaviour/behavior,buy/customer
+e|What is PPC?|Pay per click advertising where you pay when someone clicks.|pay,click,ads,bid,google
+e|What is email marketing?|Sending targeted emails to nurture leads and retain customers.|email,list/subscriber,segment,nurtur/retain,open rate
+e|What is social media marketing?|Using social platforms to build brand awareness and engagement.|platform/instagram/linkedin,brand,engage,content,audience
+e|What is a CTA?|A call to action prompting the user to act, such as Buy now.|call to action,prompt/encourage,button,action,convert
+e|What is a landing page?|A focused page visitors reach from a campaign, designed to convert.|campaign/ad,single goal/focus,convert,cta/form,page
+m|What is CTR and conversion rate?|CTR is clicks over impressions; conversion rate is conversions over visitors.|clicks,impression,conversion,visitor,percent/divid
+m|What is on page and off page SEO?|On page optimises content and HTML; off page builds authority through backlinks.|content,title/meta,backlink,authority,keyword
+m|How do you do keyword research?|Find terms by intent, volume and difficulty using tools, including long tail ones.|volume,intent,difficult/competit,long tail,tool/planner
+m|What is a marketing funnel?|Stages from awareness to consideration, conversion and loyalty.|awareness,consideration/interest,conversion,loyal/retention,stage
+m|What is Google Analytics used for?|Tracking traffic, sources, behaviour and conversions.|traffic,source,behaviour/behavior,conversion,report
+m|What is remarketing?|Showing ads to people who already visited or engaged.|previous/already visit,ads,cookie/pixel,again/return,convert
+m|What is ROI and ROAS?|ROI is profit relative to cost; ROAS is revenue per advertising rupee.|return on investment,profit,cost,revenue,ad spend
+m|How do you plan a social media campaign?|Set goals, audience, platforms, content calendar, budget and metrics.|goal,audience,platform,calendar/content,metric/budget
+m|What is A/B testing in marketing?|Comparing two versions of an ad or email to see which performs better.|two version,compar,perform,one variable,data
+m|What is influencer marketing?|Partnering with creators whose audience trusts them.|creator/influencer,audience,trust,partner/collaborat,reach/engage
+m|What is a buyer persona?|A semi fictional profile of the ideal customer.|profile,ideal customer,goal,pain,research
+h|Traffic is high but conversions are low. What do you check?|Audience fit, landing page, speed, CTA, forms and funnel drop off.|audience/intent,landing page,speed/mobile,cta/form,funnel/drop
+h|How would you allocate a small marketing budget?|Start with goals, test channels cheaply and move money to the best cost per acquisition.|goal,test,channel,cost per/cpa,realloc/scale
+h|What is CAC and LTV?|Cost to acquire a customer and lifetime value; LTV should be well above CAC.|acquisition cost,lifetime value,ratio,profit,customer
+h|What is technical SEO?|Crawlability, indexing, speed, mobile friendliness, sitemaps and structured data.|crawl,index,speed,sitemap,mobile/structured data
+h|What is marketing attribution?|Assigning conversion credit across touchpoints with first, last or multi touch models.|credit,touchpoint,first,last,multi
+h|How do you handle negative comments online?|Respond quickly and politely, move to private, resolve and learn.|quick,polite/empath,private,resolv,learn
+h|What is Quality Score in Google Ads?|A rating from expected CTR, ad relevance and landing page experience that affects cost.|ctr,relevan,landing page,cost/cpc,rank
+h|How do you measure brand awareness?|Reach, impressions, branded searches, mentions and surveys.|reach,impression,branded search,mention,survey
+h|Describe a campaign you would run for a new app.|Define audience and goal, pick channels, offer, content and metrics, then optimise.|audience,goal,channel,content/offer,metric/optimi

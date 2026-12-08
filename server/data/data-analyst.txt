@@ -1,0 +1,31 @@
+# Data Analyst|📊|SQL, Excel, statistics and visualisation
+e|What does a data analyst do?|Collects, cleans, analyses and visualises data and communicates insights to support decisions.|collect,clean,analy,visual/dashboard/report,insight/decision
+e|What is data cleaning?|Fixing missing values, duplicates, wrong formats, outliers and inconsistencies.|missing/null,duplicat,format,outlier,inconsist/error
+e|What is the difference between mean, median and mode?|Mean is the average, median is the middle value and resists outliers, mode is the most frequent.|average,middle,frequent,outlier,skew/sort
+e|What is the difference between WHERE and HAVING?|WHERE filters rows before grouping; HAVING filters groups after GROUP BY, often with aggregates.|row,before,group,after,aggregat/count/sum
+e|What are the types of SQL joins?|Inner, left, right and full outer joins, plus cross and self joins.|inner,left,right,full/outer,match
+e|What is a pivot table?|An Excel tool that summarises and groups large data by rows, columns and values.|summar,group,row,column,sum/count/aggregat
+e|What does VLOOKUP do?|Searches a value in the first column of a range and returns a value from another column, with exact or approximate match.|search/look,first column,return,column,exact/approximate
+e|Which chart would you use to show trends over time and why?|A line chart, because it shows change and direction across ordered time points.|line,time,trend,change,compar/axis
+e|What is the difference between structured and unstructured data?|Structured data fits rows and columns; unstructured data includes text, images and audio.|row/table,column/schema,text,image/audio/video,database
+e|What is a KPI?|A key performance indicator is a measurable value showing progress toward a business goal.|key performance,measur,goal/target,business,track/progress
+m|How do you handle missing values?|Understand why they are missing, then drop, impute with mean, median or mode, use a model, or flag them.|why/reason/pattern,drop/remove,imput/fill,mean/median,flag/model
+m|What is the difference between correlation and causation?|Correlation shows variables move together; causation means one causes the other, which needs experiments to prove.|together/relationship,cause,confound/third,experiment/test,imply/not
+m|Explain GROUP BY with an example.|It groups rows sharing a value so aggregates such as total sales per region can be calculated.|group,same/shar,aggregat,sum/count/avg,per/each
+m|What are window functions in SQL?|Functions like ROW_NUMBER, RANK and SUM OVER that calculate across related rows without collapsing them.|over,partition,rank/row_number,without collaps/keeps rows/each row,running/lag/lead
+m|What is standard deviation?|It measures how spread out values are around the mean; it is the square root of variance.|spread/dispers,mean,variance,square root,low/high
+m|How do you detect outliers?|Use box plots, the IQR rule, z scores or scatter plots, then check whether they are errors or real.|box plot,iqr/interquartile,z score/standard deviation,scatter/visual,investigat/error/remove
+m|What is the difference between Power BI or Tableau and Excel?|BI tools handle larger data, connect many sources and make interactive dashboards with refresh; Excel suits ad hoc work.|large,source/connect,interactiv,dashboard,refresh/automat
+m|What is a normal distribution?|A symmetric bell shaped curve where mean, median and mode are equal and about 68, 95 and 99.7 percent lie within 1, 2 and 3 standard deviations.|bell,symmetr,mean,68/95,standard deviation
+m|What is the difference between UNION and UNION ALL?|UNION removes duplicates; UNION ALL keeps all rows and is faster. Columns must match.|duplicat,remove/distinct,keep/all,faster,column
+m|How would you present findings to a non technical audience?|Start with the key message, use simple visuals, avoid jargon and give recommended actions.|simple,visual/chart,jargon,story/key message,action/recommend
+m|What is exploratory data analysis?|Examining data with summary statistics and plots to find patterns, anomalies and hypotheses before modelling.|summar,plot/visual,pattern,anomal/outlier,hypothes/before
+h|What is a p-value?|The probability of seeing results at least as extreme if the null hypothesis is true; below a threshold like 0.05 we reject the null.|probability,null hypothesis,extreme/observed,0.05/threshold/alpha,reject/significan
+h|How would you design an A/B test?|Define a hypothesis and metric, randomise users into control and variant, set sample size and duration, then test significance.|hypothes,control,random,sample size,significan
+h|Sales dropped 20 percent last month. How would you investigate?|Validate the data, break down by product, region and channel, compare periods, check external factors and recommend actions.|verify/check data,segment/break down/region/product,compar,external/season/competitor,recommend/action/cause
+h|Write the logic to find the second highest salary.|Use a subquery for MAX below the overall MAX, or DENSE_RANK ordered by salary descending and filter rank 2.|max,subquery,dense_rank/rank,order,limit/offset/=2
+h|What is the difference between star and snowflake schema?|Star has a fact table with denormalised dimensions; snowflake normalises dimensions into more tables.|fact,dimension,denormal,normal,join/performance
+h|What is ETL?|Extract data from sources, transform and clean it, then load it into a warehouse.|extract,transform,load,warehouse,clean/source
+h|Explain Type I and Type II errors.|Type I is a false positive, rejecting a true null. Type II is a false negative, failing to reject a false null.|false positive,false negative,null,reject,alpha/beta/power
+h|What is linear regression and its assumptions?|It models a linear relation between variables; assumes linearity, independence, constant variance and normal residuals.|linear,predict/relationship,independen,homoscedast/constant variance,residual/normal
+h|How do you optimise a slow SQL query?|Check the execution plan, add indexes, select only needed columns, filter early and avoid unnecessary subqueries.|execution plan/explain,index,select only/select */columns,filter/where,join/subquery

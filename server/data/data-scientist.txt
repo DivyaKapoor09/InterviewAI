@@ -1,0 +1,31 @@
+# Data Scientist|🤖|Machine learning, statistics and model building
+e|What is machine learning?|Algorithms learn patterns from data to make predictions without explicit rules.|data,learn,pattern,predict,without explicit/algorithm
+e|Supervised vs unsupervised learning?|Supervised uses labelled data for prediction; unsupervised finds structure in unlabelled data.|label,unlabel,classif/regress,cluster,predict/pattern
+e|Classification vs regression?|Classification predicts categories; regression predicts continuous values.|categor/class,continuous/numeric,predict,spam/example,price/example
+e|What is a training and test set?|The training set fits the model; the test set evaluates it on unseen data.|train,fit/learn,test,unseen,evaluat/split
+e|What is a feature?|An input variable used by a model to predict the target.|input,variable/column,predict,target,engineer/select
+e|What is overfitting?|The model learns noise, scoring high on training and poorly on new data.|noise/memor,training,unseen/new,generali,regulari/complex
+e|What is underfitting?|A model too simple to capture patterns, performing badly on both sets.|simple,pattern,both,bias,poor
+e|What is a confusion matrix?|A table of true and false positives and negatives.|true positive,false positive,false negative,true negative,table
+e|Which Python libraries are used in data science?|NumPy, Pandas, Matplotlib, Seaborn and scikit-learn.|numpy,pandas,matplotlib/seaborn,scikit/sklearn,tensorflow/pytorch
+e|What is data preprocessing?|Cleaning, encoding, scaling and splitting data before modelling.|clean,missing,encod,scal/normali,split
+m|Explain precision and recall.|Precision is correct positives among predicted positives; recall is correct positives among actual positives.|predicted positive,actual positive,false positive,false negative,f1/trade
+m|What is the bias variance trade off?|High bias underfits and high variance overfits; we balance complexity to minimise total error.|bias,variance,underfit,overfit,complexity
+m|What is cross validation?|Splitting data into k folds, training and validating repeatedly for a reliable estimate.|fold,k,train,validat,reliab/average
+m|What is regularization?|Adding a penalty on weights, L1 or L2, to reduce overfitting.|penalty,weight/coefficient,l1/lasso,l2/ridge,overfit
+m|How does a decision tree work?|It splits data on features by Gini or entropy until leaves give predictions.|split,feature,gini/entropy,leaf,depth/prun
+m|What is a random forest?|An ensemble of trees on bootstrapped data and random features, combined by voting or averaging.|ensemble,tree,bootstrap/bagging,random feature,vot/averag
+m|Explain k-means clustering.|Choose k centroids, assign points, update centroids and repeat until stable.|centroid,assign,distance,repeat/iterat,elbow/k
+m|What is logistic regression?|A classification model using the sigmoid function to output probabilities.|classif,sigmoid,probability,threshold,binary
+m|Why scale features?|So large ranges do not dominate distance or gradient based algorithms.|range/magnitude,distance,gradient,standardi/min max,converg
+m|How do you handle imbalanced data?|Resample, use SMOTE or class weights, and measure with F1 or PR AUC.|oversampl,undersampl,smote,class weight,f1/recall/auc
+m|What is the ROC curve and AUC?|A plot of true positive against false positive rate across thresholds; AUC summarises separation.|true positive rate,false positive rate,threshold,area,separat/0.5
+h|What is gradient descent?|Iteratively updating parameters opposite the gradient of the loss with a learning rate.|loss/cost,gradient,learning rate,iterat/update,minim
+h|Bagging vs boosting?|Bagging trains models in parallel to cut variance; boosting trains sequentially on errors to cut bias.|parallel,sequential,variance,bias,error/xgboost
+h|What is PCA?|It projects data onto orthogonal components capturing maximum variance to reduce dimensions.|dimension,component,variance,orthogonal,eigen
+h|What are neural networks and backpropagation?|Layers of weighted neurons with activations; backpropagation computes gradients by the chain rule to update weights.|layer,weight,activation,chain rule,gradient
+h|What is data leakage?|Information unavailable at prediction time enters training, giving inflated scores.|information,train,test/future,inflat/optimistic,split before/pipeline
+h|How would you deploy a model?|Save it, serve through an API in a container, monitor drift and retrain.|api,save/serial,container/docker,monitor/drift,retrain
+h|Explain the central limit theorem.|Sample means approach a normal distribution as sample size grows, whatever the population.|sample mean,normal,sample size,population,regardless/any
+h|What is a transformer or LLM?|A neural architecture using attention to relate tokens, pretrained on large text.|attention,token,parallel/context,pretrain,language
+h|How do you choose an evaluation metric?|Match it to the business cost of errors and the data balance.|business,cost,imbalance,precision/recall,rmse/mae/accuracy

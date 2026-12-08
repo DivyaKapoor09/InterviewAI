@@ -1,0 +1,31 @@
+# Java Developer|☕|Core Java, collections, JVM and Spring
+e|Why is Java platform independent?|Source compiles to bytecode which any Java Virtual Machine can run.|bytecode,jvm/virtual machine,compil,any platform/operating system,write once
+e|What is the difference between JDK, JRE and JVM?|JVM runs bytecode, JRE is JVM plus libraries, JDK is JRE plus development tools.|run,bytecode,librar,development tool/compiler,jre
+e|What are the primitive data types in Java?|byte, short, int, long, float, double, char and boolean.|int,long,double/float,char,boolean
+e|What is a constructor?|A special method with the class name and no return type that initialises new objects.|initiali,class name,return type,object,overload/default
+e|What is the difference between String and StringBuilder?|String is immutable; StringBuilder is mutable and efficient for repeated changes.|immutable,mutable,new object,efficien/perform,thread/buffer
+e|What does static mean?|The member belongs to the class rather than an instance and is shared.|class,instance/object,shared,without creat,memory/main
+e|Explain public static void main.|public is accessible to the JVM, static needs no object, void returns nothing, main is the entry point.|public,static,void/return,entry,jvm/object
+e|What is inheritance in Java?|A class acquires fields and methods of a parent with extends, enabling reuse.|extends,parent/super,child/sub,reus,method
+e|What are access modifiers?|private, default, protected and public control visibility.|private,protected,public,default/package,visib/access
+e|What is the difference between an array and an ArrayList?|Arrays have fixed size and can hold primitives; ArrayList resizes dynamically and holds objects.|fixed,dynamic/resiz,primitive,object,method/collection
+m|What is the difference between == and equals()?|== compares references for objects; equals compares content when overridden.|reference,content/value,object,overrid,hashcode/string
+m|Explain the Java Collections framework.|Interfaces List, Set, Queue and Map with implementations like ArrayList, HashSet and HashMap.|list,set,map,queue,implement/interface
+m|How does HashMap work internally?|Keys are hashed to buckets; collisions form linked lists or trees, with resizing at the load factor.|hash,bucket,collision,tree/linked,load factor/resiz
+m|What is the difference between checked and unchecked exceptions?|Checked ones must be caught or declared at compile time; unchecked extend RuntimeException.|compile,runtime,declare/throws,catch/handle,ioexception/nullpointer
+m|What are final, finally and finalize?|final prevents change or override, finally always runs after try, finalize was a deprecated cleanup hook.|constant/cannot be changed,overrid/inherit,finally,try,garbage/deprecat
+m|What is multithreading in Java?|Running threads concurrently by extending Thread or implementing Runnable, or using executors.|thread,runnable,concurren,executor/start,synchron
+m|What is synchronization?|Controlling access to shared resources with locks so only one thread enters a critical section.|shared,lock/monitor,one thread,critical/race,synchronized
+m|What are lambda expressions and streams?|Lambdas are concise functions; streams process collections declaratively with filter, map and reduce.|lambda,functional,filter,map,reduce/collect
+m|What is the difference between an interface and an abstract class in Java?|Interfaces support multiple implementation with constants and default methods; abstract classes hold state and constructors and allow single inheritance.|implement,multiple,default method,state/constructor,single/extends
+m|What is autoboxing?|Automatic conversion between primitives and wrapper classes.|automatic,primitive,wrapper,integer,unbox
+m|What is JDBC?|An API to connect Java to databases using connections, statements and result sets.|database,connection,statement,resultset,driver
+h|Explain JVM memory areas.|Heap holds objects, stack holds frames and locals, plus metaspace, program counter and native stacks.|heap,stack,metaspace/method area,object,local/frame
+h|How does garbage collection work in Java?|Unreachable objects are reclaimed using generational collectors such as G1 with young and old generations.|unreachab/referenc,young,old,generation,g1/mark
+h|What is the volatile keyword?|It guarantees visibility of changes across threads and ordering, but not atomicity.|visib,main memory,thread,atomic,reorder/cache
+h|What is dependency injection in Spring?|The container creates and supplies objects a class needs, reducing coupling, for example by constructor injection.|container,inject,coupl,bean,constructor/inversion
+h|What is Spring Boot?|A framework over Spring with auto configuration, starters and embedded servers to build apps quickly.|auto config,starter,embedded,spring,quick/standalone
+h|What is the difference between fail fast and fail safe iterators?|Fail fast throws ConcurrentModificationException on change; fail safe iterates over a copy or concurrent structure.|concurrentmodification,modif,copy,arraylist/hashmap,concurrenthashmap/copyonwrite
+h|Explain ConcurrentHashMap.|A thread safe map using fine grained locking and CAS so reads rarely block.|thread safe,segment/bucket,lock,cas,read
+h|What is the Java memory leak and how do you find it?|Objects still referenced but unused; use heap dumps and profilers, close resources and clear static collections.|referenc,unused,heap dump,profiler,static/close
+h|Why override hashCode when overriding equals?|The contract says equal objects must return the same hash code, otherwise a HashMap or HashSet looks in the wrong bucket during lookup.|contract,equal,same hash,hashmap/hashset,bucket/lookup
